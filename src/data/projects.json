@@ -1,0 +1,237 @@
+[
+  {
+  "id": "kayanou-finance-platform",
+  "title": "Kayanou – Finance Management Platform",
+  "short": "Enterprise-style financial platform with dashboards and role-based access",
+  "overview": "Kayanou is a full-stack financial management platform developed in collaboration with a client, designed to help organizations manage budgets, documents, communication, and financial insights through a centralized system.",
+  "problem": "The client required a scalable platform to manage financial data, user roles, internal communication, and analytics, but lacked a unified system to handle these workflows securely and efficiently.",
+  "solution": "Worked in a team to design and build a full-stack application with role-based access control, secure authentication, and interactive dashboards. Collaborated closely with the client through iterative feedback cycles to refine requirements and deliver a production-ready system.",
+  "features": [
+    "Role-based access control for secure user management",
+    "JWT-based authentication and authorization",
+    "Financial dashboards with data visualization",
+    "Budget tracking and financial analytics tools",
+    "Document storage and management system",
+    "Internal communication features between users",
+    "Responsive UI with user-centered design"
+  ],
+  "tech": [
+    "React",
+    "Node.js",
+    "MongoDB",
+    "Express.js",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "JWT Authentication"
+  ],
+  "github": "https://github.com/UAlberta-CMPUT401/f24project-Kayanou",
+  "live": "https://kayanou.onrender.com/",
+  "video": "https://drive.google.com/file/d/1koQh1Daxyp2ljauY-Za04vqWY2wAl9f3/view",
+  "image": "/images/kayanou-banner.png",
+  "learned": [
+    "Working with real clients to translate requirements into technical solutions",
+    "Agile development practices including sprint planning and iterative delivery",
+    "Designing secure systems with authentication and role-based access",
+    "Building interactive dashboards for data-driven insights",
+    "Collaborating in a team using Git and code reviews",
+    "End-to-end product development from design to deployment"
+  ],
+  "role": "Collaborated in a team of 6 developers over 6 months, contributing to frontend, backend, API development, authentication, testing, and deployment while working closely with a client in an Agile environment."
+  },
+    {
+  "id": "mocha-social-network",
+  "title": "Mocha – Distributed Social Networking Application",
+  "short": "Federated social platform with cross-node communication",
+  "overview": "Mocha is a distributed social networking platform that enables users across independent servers (nodes) to interact through a federated REST API. It supports decentralized communication of posts, comments, likes, and follow requests while maintaining node autonomy.",
+  "problem": "Traditional social networks are centralized, limiting user control and scalability. Building a decentralized system introduces challenges in cross-server communication, data consistency, and authentication.",
+  "solution": "Developed a federated architecture using Django and REST APIs to enable communication between nodes. Implemented inbox-based message handling, standardized data models for foreign content, and secure authentication mechanisms to ensure safe and consistent interactions across servers.",
+  "features": [
+    "Federated social networking across independent nodes",
+    "Inbox system for posts, comments, likes, and follows",
+    "Support for local and foreign authors and content",
+    "Post visibility controls (Public, Friends, Unlisted, Private)",
+    "Markdown and image post support",
+    "Follow system with remote request handling",
+    "RESTful API for inter-node communication"
+  ],
+  "tech": [
+    "Python",
+    "Django",
+    "PostgreSQL",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Docker",
+    "REST APIs"
+  ],
+  "github": "https://github.com/Tjasn159/Mocha/tree/main",
+  "live": "",
+  "image": "/images/mocha-banner.png",
+  "gallery": [
+    "https://github.com/Tjasn159/Mocha/blob/main/w25-project-mod-mocha-main/app/static/authors/images/Screenshot%20(59).png"
+  ],
+  "learned": [
+    "Designing and building distributed systems",
+    "Implementing RESTful APIs for cross-service communication",
+    "Handling foreign vs local data models in federated systems",
+    "Working in Agile teams with Git-based workflows",
+    "Containerization with Docker for consistent environments",
+    "Applying testing strategies for backend reliability",
+    "Understanding CI/CD and deployment pipelines"
+  ],
+  "role": "Worked in a team of 6 over 4 months, contributing to backend API design, database schema development, authentication, and testing.", 
+  "video": "https://www.youtube.com/watch?v=viOFeeVYwWs"
+  },
+  {
+  "id": "event-horizon",
+  "title": "Event Horizon – Event Management Mobile Application",
+  "short": "Mobile app for discovering and managing events with maps and QR check-ins",
+  "overview": "Event Horizon is a mobile application that connects users through nearby events, allowing them to discover, navigate, and interact with events in real time using location-based services and QR technology.",
+  "problem": "Event discovery and attendance tracking are often fragmented, lacking real-time updates, seamless check-ins, and intuitive location-based features.",
+  "solution": "Developed a mobile app using Firebase and Google Maps API to enable real-time event discovery, QR-based check-ins, and push notifications, providing a seamless and interactive user experience.",
+  "features": [
+    "Interactive map for discovering nearby events",
+    "QR code scanning for fast event check-ins",
+    "Real-time notifications using Firebase Cloud Messaging",
+    "Role-based user permissions and access control",
+    "Location-based event search and filtering",
+    "Real-time data synchronization with Firebase"
+  ],
+  "tech": [
+    "Java",
+    "Firebase",
+    "Google Cloud",
+    "Google Maps API",
+    "Firebase Cloud Messaging",
+    "Android Development"
+  ],
+  "github": "https://github.com/khushilad/EventHorizon",
+  "video": "https://www.youtube.com/watch?v=p0VZrdQXKB4",
+  "live": "",
+  "image": "/images/eventHorizon_poster.png",
+  "gallery": [
+    "/images/eventHorizon/Screenshot (53).png",
+    "/images/eventHorizon/Screenshot (54).png",
+    "/images/eventHorizon/Screenshot (55).png",
+    "/images/eventHorizon/Screenshot (57).png"
+  ],
+  "learned": [
+    "Building mobile applications with Firebase backend services",
+    "Integrating Google Maps for location-based features",
+    "Implementing QR-based workflows for real-world use cases",
+    "Designing systems using design patterns (Factory Pattern)",
+    "Managing real-time data synchronization and notifications",
+    "Handling user roles and authentication in mobile apps"
+  ],
+  "role": "Developed a Java-based Android application, implementing core features including map integration, QR scanning, real-time updates, and user workflows."
+ },
+  {
+  "id": "gym-buddy",
+  "title": "Gym Buddy – Fitness Tracking Web Application",
+  "short": "Full-stack MERN app for tracking workouts and achievements",
+  "overview": "Gym Buddy is a full-stack fitness journaling application that helps users track their physical progress, document achievements, and stay motivated through structured logging and media-supported posts.",
+  "problem": "Users often lack a simple and flexible way to track fitness progress, organize achievements, and revisit past milestones in a meaningful way.",
+  "solution": "Built a MERN stack application that allows users to create and manage fitness entries with images and tags, enabling easy organization, filtering, and long-term progress tracking.",
+  "features": [
+    "Create, edit, and delete fitness journal entries",
+    "Image upload support for progress tracking",
+    "Custom tagging system for organizing posts",
+    "Filter posts by tags for quick navigation",
+    "Responsive UI for smooth user experience"
+  ],
+  "tech": [
+    "MongoDB",
+    "Express.js",
+    "React",
+    "Node.js",
+    "Redux Toolkit",
+    "JavaScript",
+    "HTML",
+    "CSS"
+  ],
+  "github": "https://github.com/khushilad/gymBuddy",
+  "live": "",
+  "image": "/images/gym-buddy-banner.png",
+  "learned": [
+    "Building full-stack applications using the MERN stack",
+    "State management with Redux Toolkit",
+    "Designing RESTful APIs and handling client-server communication",
+    "Implementing file uploads and media handling",
+    "Debugging APIs and database interactions using Postman",
+    "Self-learning and applying full-stack development concepts"
+  ],
+  "role": "Independently designed and developed the entire application, including frontend, backend, database design, and API integration."
+  }, 
+  {
+  "id": "stock-revenue-dashboard",
+  "title": "Data Analysis Dashboard: Stock & Revenue Insights",
+  "short": "End-to-end data analysis with interactive dashboard",
+  "overview": "This project analyzes historical stock prices and company revenue data to uncover trends, relationships, and insights using data analysis and visualization techniques.",
+  "problem": "Stock and revenue data are often scattered across multiple sources, making it difficult to identify trends and relationships efficiently.",
+  "solution": "Collected data via APIs and web scraping, cleaned and structured it using Python, and built an interactive dashboard in IBM Cognos Analytics to visualize insights.",
+  "features": [
+    "Data collection via APIs and web scraping",
+    "Data cleaning and transformation",
+    "Exploratory data analysis (EDA)",
+    "Statistical analysis and trend detection",
+    "Interactive dashboard visualization"
+  ],
+  "tech": [
+    "Python",
+    "SQL",
+    "Pandas",
+    "NumPy",
+    "IBM Cognos Analytics",
+    "Google Colab"
+  ],
+  "github": "https://github.com/khushilad/Dashboard-Stock-Revenue-Data",
+  "live": "",
+  "image": "/images/stock-revenue-dashboard.png",
+  "gallery": [
+    "https://github.com/user-attachments/assets/38c56a88-6335-4aff-97e8-d4022384e53a",
+    "https://github.com/user-attachments/assets/d5c6e1a7-a77a-4187-91a5-a380b4ba45e0",
+    "https://github.com/user-attachments/assets/419dd842-b2e7-4cf9-939f-3d9bc4131ef6"
+  ],
+  "learned": [
+    "End-to-end data analysis workflow",
+    "Combining multiple data sources (APIs and scraping)",
+    "Building interactive dashboards",
+    "Communicating insights through data visualization"
+  ]
+  }, 
+  {
+  "id": "spam-detector",
+  "title": "Email Spam Detector",
+  "short": "Naive Bayes model for spam classification",
+  "overview": "A simple machine learning application that classifies email messages as spam or ham using a Naive Bayes algorithm, with a lightweight web interface for real-time predictions.",
+  "problem": "Email users need a fast and efficient way to filter spam messages from legitimate communication.",
+  "solution": "Trained a Naive Bayes model on labeled email data and deployed it through a simple interface, allowing users to input text and receive instant classification results.",
+  "features": [
+    "Spam vs ham classification using Naive Bayes",
+    "Text preprocessing and feature extraction",
+    "Real-time prediction through a web interface",
+    "Model serialization using Pickle"
+  ],
+  "tech": [
+    "Python",
+    "Scikit-learn",
+    "Naive Bayes",
+    "Streamlit",
+    "Google Colab",
+    "Pickle"
+  ],
+  "github": "https://github.com/khushilad/spamDetector",
+  "live": "",
+  "image": "/images/spam-detector.png",
+  "learned": [
+    "Fundamentals of machine learning classification",
+    "Text preprocessing techniques for NLP tasks",
+    "Training and evaluating models using Scikit-learn",
+    "Serializing models using Pickle for reuse",
+    "Deploying simple ML apps with Streamlit"
+  ],
+  "role": "Independently developed a basic machine learning model and interface as an early project to explore applied ML concepts."
+}
+
+]

@@ -1,0 +1,94 @@
+.project-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.banner img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.back-btn {
+  background: transparent;
+  color: #111;
+  margin-bottom: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  color: purple;
+}
+
+.short {
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.github-link{
+  display: inline-block;
+  margin: 15px 0;
+  padding: 10px 16px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.video-link{
+  display: inline-block;
+  margin: 15px 10px;
+  padding: 10px 16px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+
+.github-link:hover .video-link:hover {
+  background: #000;
+  color: purple;
+}
+h1, p {
+    color: #111;
+}
+hr {
+  margin: 30px 0;
+}
+
+.details h2 {
+  margin-top: 20px;
+  color: #111;
+}
+
+.details ul {
+  padding-left: 20px;
+}
+
+.tech {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+
+.tech li {
+  background: #eee;
+  padding: 6px 10px;
+  border-radius: 5px;
+  color: #111;
+}
+
+.project-page h1 {
+  line-height: 1.2;   /* or 1.3–1.4 if needed */
+  margin: 10px 0;
+}
+
+ul li {
+    color: #111;
+}
