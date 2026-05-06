@@ -5,7 +5,7 @@
   position: sticky;
   top: 0;
 
-  background: var(--bg);
+  background: #111;
   backdrop-filter: blur(10px);
 
   border-bottom: 1px solid #eee;

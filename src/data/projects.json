@@ -131,7 +131,7 @@
   "title": "Gym Buddy – Fitness Tracking Web Application",
   "short": "Full-stack MERN app for tracking workouts and achievements",
   "overview": "Gym Buddy is a full-stack fitness journaling application that helps users track their physical progress, document achievements, and stay motivated through structured logging and media-supported posts.",
-  "problem": "Users often lack a simple and flexible way to track fitness progress, organize achievements, and revisit past milestones in a meaningful way.",
+  "problem": "I personally lacked a simple and flexible way to track fitness progress, organize achievements, and revisit past milestones in a meaningful way without having to post on a social media platform.",
   "solution": "Built a MERN stack application that allows users to create and manage fitness entries with images and tags, enabling easy organization, filtering, and long-term progress tracking.",
   "features": [
     "Create, edit, and delete fitness journal entries",
